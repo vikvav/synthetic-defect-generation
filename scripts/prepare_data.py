@@ -54,7 +54,7 @@ def main():
 
     if TEST_DIR.exists():
         test_pairs = find_pairs(TEST_DIR)
-        print(f"Test-пар найдено: {len(test_pairs)}")
+        print(f"Тест-пар найдено: {len(test_pairs)}")
 
 if __name__ == "__main__":
     main()
