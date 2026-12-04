@@ -44,7 +44,7 @@ class DefectDataset(Dataset):
 
         return image, mask
 
-
+   
 if __name__ == "__main__":
     dataset = DefectDataset("data/kolektor/splits/train.csv")
     loader = DataLoader(dataset, batch_size=2, shuffle=True, num_workers=0)
