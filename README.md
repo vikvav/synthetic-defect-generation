@@ -21,3 +21,10 @@ synthetic-defect-generation/
 |
 └── results/
     └── validation_exaples/            # Примеры работы модели
+project/
+│── src/            # исходный код
+│── tests/          # тесты
+│── docs/           # документация
+│── requirements.txt (или package.json)
+│── README.md
+│── LICENSE
