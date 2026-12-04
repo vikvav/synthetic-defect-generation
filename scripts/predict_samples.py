@@ -12,7 +12,7 @@ from torchvision.transforms import InterpolationMode
 ROOT = Path(__file__).resolve().parents[1]
 VAL_CSV = ROOT / "data/kolektor/splits/val.csv"
 CHECKPOINT = ROOT / "outputs/baseline/best_model.pth"
-OUT = ROOT / "outputs/baseline/validation_examples"
+OUT = ROOT / "results/validation_examples"
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 OUT.mkdir(parents=True, exist_ok=True)
@@ -73,7 +73,7 @@ for i, row in enumerate(selected):
         ax.axis("off")
 
     plt.tight_layout()
-    plt.savefig(OUT / f"3_epoch_sample_{i + 1}.png", dpi=150)
+    plt.savefig(OUT / f"best_sample_{i + 1}.png", dpi=150)
     plt.close()
 
 print(f"Сохранено примеров: {len(selected)}")
