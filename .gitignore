@@ -7,8 +7,7 @@ __pycache__/
 *.pyc
 
 # Данные
-data/kolektor/train/
-data/kolektor/test/
+data/
 
 # Модели
 models/
